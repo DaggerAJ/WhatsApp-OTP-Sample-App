@@ -9,7 +9,7 @@ android {
     compileSdk 33
     buildToolsVersion '33.0.1'
     defaultConfig {
-        applicationId "com.example.whatsappotpsample" 
+        applicationId "com.example.whatsappotpsample"
         minSdk 24
         targetSdk 33
         versionCode 1
@@ -102,7 +102,7 @@ dependencies {
     implementation 'org.apache.httpcomponents.client5:httpclient5:5.0.3'
     implementation 'org.apache.commons:commons-lang3:3.12.0'
     implementation "com.google.dagger:hilt-android:2.51.1"
-    implementation 'com.whatsapp.otp:whatsapp-otp-android-sdk:0.2.0'
+    implementation 'com.whatsapp.otp:whatsapp-otp-android-sdk:1.0.0'
     annotationProcessor "com.google.dagger:hilt-compiler:2.51.1"
     testImplementation 'junit:junit:4.13.2'
     testImplementation 'junit:junit:4.13.2'
